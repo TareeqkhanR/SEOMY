@@ -13,7 +13,7 @@ export const revalidate = 86400; // Refresh cached pages once every 24 hours
 export async function generateStaticParams() {
   const allTags = await getAllTags({
     // If you have very many pages, you can only render a subset at compile-time. The rest will be rendered & cached at first access.
-    // limit: 10
+    limit: 10
   });
 
   return allTags
